@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>Apple Watch - Série 9</title>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-logo">Apple Watch</div>
+            <ul class="nav-menu">
+                <li><a href="#hero">Início</a></li>
+                <li><a href="#colors">Cores</a></li>
+                <li><a href="#features">Recursos</a></li>
+                <li><a href="#specs">Especificações</a></li>
+            </ul>
+            <button class="btn-buy">Comprar</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title fade-in">Apple Watch Série 9</h1>
+            <p class="hero-subtitle fade-in">Mais inteligente. Mais brilhante. Mais poderoso.</p>
+            <div class="hero-price fade-in">A partir de R$ 4.299</div>
+            <div class="hero-buttons fade-in">
+                <button class="btn-primary">Comprar agora</button>
+                <button class="btn-secondary">Saiba mais</button>
+            </div>
+        </div>
+        <div class="hero-image fade-in">
+            <img src="./assets/imagens/imagem-0.jpeg" alt="Apple Watch" id="mainWatch">
+        </div>
+    </section>
+
+    <!-- Color Selector Section -->
+    <section id="colors" class="colors-section">
+        <div class="container">
+            <h2 class="section-title">Escolha sua cor favorita</h2>
+            <p class="section-subtitle">Expresse seu estilo com uma variedade de cores vibrantes</p>
+            
+            <div class="color-selector">
+                <div class="color-options">
+                    <button class="color-btn active" data-color="meia-noite" data-name="Meia-Noite">
+                        <img src="./assets/imagens/opcoes-cores/meia-noite.jpeg" alt="Meia-Noite">
+                        <span>Meia-Noite</span>
+                    </button>
+                    <button class="color-btn" data-color="estelar" data-name="Estelar">
+                        <img src="./assets/imagens/opcoes-cores/estelar.jpeg" alt="Estelar">
+                        <span>Estelar</span>
+                    </button>
+                    <button class="color-btn" data-color="rosa-claro" data-name="Rosa Claro">
+                        <img src="./assets/imagens/opcoes-cores/rosa-claro.jpeg" alt="Rosa Claro">
+                        <span>Rosa Claro</span>
+                    </button>
+                    <button class="color-btn" data-color="verde-cipreste" data-name="Verde Cipreste">
+                        <img src="./assets/imagens/opcoes-cores/verde-cipreste.jpeg" alt="Verde Cipreste">
+                        <span>Verde Cipreste</span>
+                    </button>
+                    <button class="color-btn" data-color="azul-inverno" data-name="Azul Inverno">
+                        <img src="./assets/imagens/opcoes-cores/azul-inverno.jpeg" alt="Azul Inverno">
+                        <span>Azul Inverno</span>
+                    </button>
+                </div>
+
+                <div class="color-display">
+                    <div class="watch-carousel">
+                        <button class="carousel-btn prev" id="prevBtn">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="15 18 9 12 15 6"></polyline>
+                            </svg>
+                        </button>
+                        <div class="watch-image-container">
+                            <img src="./assets/imagens/imagem-1.jpeg" alt="Apple Watch" id="colorWatch" class="watch-main-image">
+                        </div>
+                        <button class="carousel-btn next" id="nextBtn">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="color-info">
+                        <h3 id="colorName">Meia-Noite</h3>
+                        <p>Caixa de alumínio com pulseira esportiva</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <h2 class="section-title">Recursos incríveis</h2>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">💪</div>
+                    <h3>Monitoramento de Saúde</h3>
+                    <p>Acompanhe sua frequência cardíaca, sono e níveis de oxigênio no sangue com precisão avançada.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🏃</div>
+                    <h3>Treinos Personalizados</h3>
+                    <p>Mais de 100 tipos de treino para você se manter ativo e alcançar suas metas de fitness.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">☀️</div>
+                    <h3>Tela Sempre Ativa</h3>
+                    <p>Display Retina sempre ativo, 2x mais brilhante ao sol que a geração anterior.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🔋</div>
+                    <h3>Bateria de Longa Duração</h3>
+                    <p>Até 18 horas de bateria para acompanhar você durante todo o dia.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🌊</div>
+                    <h3>Resistente à Água</h3>
+                    <p>À prova d'água até 50 metros. Perfeito para natação e esportes aquáticos.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Conectividade Total</h3>
+                    <p>Receba notificações, faça chamadas e responda mensagens direto do seu pulso.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specs Section -->
+    <section id="specs" class="specs-section">
+        <div class="container">
+            <h2 class="section-title">Especificações Técnicas</h2>
+            
+            <div class="specs-grid">
+                <div class="spec-item">
+                    <img src="./assets/imagens/imagem-2.jpeg" alt="Apple Watch Specs">
+                </div>
+                <div class="spec-content">
+                    <div class="spec-detail">
+                        <h4>Display</h4>
+                        <p>Retina LTPO OLED sempre ativo<br>Até 2000 nits de brilho</p>
+                    </div>
+                    <div class="spec-detail">
+                        <h4>Chip</h4>
+                        <p>S9 SiP com CPU de 4 núcleos<br>GPU de 4 núcleos</p>
+                    </div>
+                    <div class="spec-detail">
+                        <h4>Sensores</h4>
+                        <p>Sensor cardíaco de 3ª geração<br>Sensor de oxigênio no sangue<br>Sensor de temperatura</p>
+                    </div>
+                    <div class="spec-detail">
+                        <h4>Conectividade</h4>
+                        <p>GPS + Cellular<br>Bluetooth 5.3<br>Wi-Fi 4</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Pronto para começar?</h2>
+            <p>Experimente o Apple Watch e transforme sua rotina</p>
+            <button class="btn-primary large">Comprar Apple Watch</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Apple Inc. Todos os direitos reservados.</p>
+            <div class="footer-links">
+                <a href="#">Política de Privacidade</a>
+                <a href="#">Termos de Uso</a>
+                <a href="#">Suporte</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./assets/js/app.js"></script>
+</body>
+</html>
